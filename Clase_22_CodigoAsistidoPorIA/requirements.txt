@@ -1,0 +1,25 @@
+# Ambiente de las actividades de código asistido por IA
+# Econometría II — Facultad de Economía, UNAM
+#
+# Instalar con:  pip install -r requirements.txt
+# Verificar con: 00_Flujo_de_trabajo/Verificar_Ambiente.ipynb
+#
+# Las versiones se fijan con >=. Todos los cuadernos del repositorio se
+# verificaron (28 sep 2026) con pandas 2.2 / statsmodels 0.14 / linearmodels 6.1
+# y con pandas 3.0 / statsmodels 0.15 / linearmodels 7.0.
+# Ojo: entre versiones SÍ cambian comportamientos. En pandas 3,
+# df['col'].fillna(0, inplace=True) deja de modificar df sin avisar
+# (ver Clase_10_TruncamientoYCensura). En un TRABAJO PROPIO conviene fijarlas
+# con == : es la diferencia entre "corre" y "da el mismo número".
+# Ver 05_Reproducibilidad/lista_de_verificacion.md, punto 2.
+
+numpy>=1.24
+pandas>=2.0
+statsmodels>=0.14
+scipy>=1.10
+matplotlib>=3.7
+seaborn>=0.12
+
+# Opcionales, según la clase que se acompañe:
+# linearmodels>=6.0      datos panel (Clase_04) y sistemas (Clase_03)
+# scikit-learn>=1.3      Clases 15 a 21

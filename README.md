@@ -1,0 +1,83 @@
+# Econometría II — Facultad de Economía, UNAM
+
+Material de código del curso de **Econometría II**, semestre **2027-II**.
+
+**Profesores:** Benjamín Oliva · Jésica Tapia · Omar Alfaro
+
+El curso se concentra en la **aplicación**: elegir un método, defender por qué contesta la pregunta y verificar el
+resultado. La teoría está en las [Notas de Clase](Notas/), y cada carpeta corresponde a una sección de ellas.
+
+> **Cómo trabajar con este material en tiempos de la IA.** Un asistente puede escribir casi todo el código de este
+> repositorio. Lo que se aprende aquí es a **juzgar** si la respuesta es correcta. Por eso muchos cuadernos usan
+> datos simulados, donde el resultado verdadero se conoce, piden escribir una predicción antes de correr nada y
+> cierran con una respuesta de IA que contiene errores por encontrar.
+
+## Temario y materiales
+
+| Unidad | Tema | Notas | Carpetas |
+|:--:|---|:--:|---|
+| 0 | Herramientas de cómputo | — | [`Clase_00`](Clase_00_IntroduccionPython/) Python · [`Clase_22`](Clase_22_CodigoAsistidoPorIA/) código asistido por IA (transversal) |
+| 1 | Repaso: MCO y variables instrumentales | 1 a 3 | [`Clase_01`](Clase_01_RegresionLineal/) · [`Clase_02`](Clase_02_VariablesInstrumentales/) |
+| 2 | Sistemas de ecuaciones | 4 | [`Clase_03`](Clase_03_SistemasDeEcuaciones/) |
+| 3 | Datos panel | 5 | [`Clase_04`](Clase_04_DatosPanel/) |
+| 4 | Modelos no lineales | 6 a 8 | [`Clase_05`](Clase_05_EleccionBinaria/) binaria · [`06`](Clase_06_LogitMultinomial/) multinomial · [`07`](Clase_07_LogitOrdinal/) ordinal · [`08`](Clase_08_ModelosDeConteo/) conteo · [`09`](Clase_09_SeleccionDeMuestra/) selección · [`10`](Clase_10_TruncamientoYCensura/) censura |
+| 5 | Inferencia causal | 9 | [`Clase_11`](Clase_11_DiferenciaEnDiferencias/) diferencia en diferencias · [`12`](Clase_12_ControlSintetico/) control sintético · [`13`](Clase_13_SeleccionEnObservables/) selección en observables · [`14`](Clase_14_RegresionDiscontinua/) regresión discontinua |
+| 6 | Aprendizaje estadístico, texto y modelos de lenguaje | 11 y 12 | [`Clase_15`](Clase_15_AprendizajeEstadistico/) Lasso · [`16`](Clase_16_LogitML/) logit clasificador · [`17`](Clase_17_LogitOrdinalML/) logit ordinal en R · [`18`](Clase_18_Agrupamiento/) agrupamiento · [`19`](Clase_19_ArbolesYRedes/) árboles y redes · [`20`](Clase_20_DobleAprendizaje/) doble aprendizaje · [`21`](Clase_21_TextoYModelosDeLenguaje/) texto y modelos de lenguaje |
+
+La guía, la rúbrica y la plantilla del proyecto están en [`Proyecto_Final/`](Proyecto_Final/). La unidad 5 se imparte en
+este orden: 13, 11, 14 y 12. Son optativas la 17, la 18 y las redes neuronales de la 19. 
+
+## Evaluación
+
+| Componente | Peso | Fecha |
+|---|:--:|---|
+| Primer examen, presencial (unidades 1 a 4) | 25 % | semana del 5 de abril |
+| Segundo examen, presencial (unidades 5 y 6) | 20 % | semana del 24 de mayo |
+| Cinco auditorías; cuentan las cuatro mejores | 20 % | semanas 3, 5, 8, 12 y 15 |
+| Proyecto: propuesta | 5 % | semana del 12 de abril |
+| Proyecto: trabajo escrito y repositorio | 20 % | 28 de mayo |
+| Proyecto: defensa oral, calificación individual | 10 % | 1 al 11 de junio |
+
+El detalle y el calendario semanal están en el [programa del curso](Notas/Programa_Econometria_II.pdf).
+
+## Cómo empezar
+
+```bash
+git clone https://github.com/benjov/Econometria-II-2027.git
+cd Econometria-II-2027
+python3 -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+jupyter lab
+```
+
+En Google Colab, suba también los archivos de datos de la carpeta. La `Clase_17` usa R. Los cuadernos se verificaron con
+Python 3.9 y 3.14; las redes neuronales requieren además `tensorflow`.
+
+## Simuladores
+
+Corren en el navegador, sin instalar nada. Son del curso de Econometría I y sirven igual aquí:
+[MCO](https://benjov.github.io/Econometria-I-2026/sim/mco.html) ·
+[Colisionador](https://benjov.github.io/Econometria-I-2026/sim/colisionador.html) ·
+[Instrumentos débiles](https://benjov.github.io/Econometria-I-2026/sim/instrumentos.html) ·
+[Efectos fijos](https://benjov.github.io/Econometria-I-2026/sim/efectos-fijos.html) ·
+[Diferencia en diferencias](https://benjov.github.io/Econometria-I-2026/sim/did.html) ·
+[Logit y probit](https://benjov.github.io/Econometria-I-2026/sim/logit-probit.html)
+
+## Otros recursos
+
+* [Material complementario](https://drive.google.com/drive/folders/1dhWf9xWX3Q_XpEDNyhI2rnwQ5ljbyQC5?usp=sharing) (bibliografía y artículos)
+* [Videos del semestre 2026-II](https://www.youtube.com/playlist?list=PLlCKfRj1U6SyNRETe5vsZ34WCFJLKI7ok)
+* [Repositorio del semestre 2026-II](https://github.com/benjov/Econometria-II-2026)
+
+## Bibliografía básica
+
+* **Wooldridge, J. M. (2010).** *Econometric Analysis of Cross Section and Panel Data*, 2a ed. MIT Press. Texto del curso.
+* Cunningham, S. (2021). *Causal Inference: The Mixtape*. Yale University Press.
+* Hastie, T., Tibshirani, R. y Friedman, J. *The Elements of Statistical Learning*, 2a ed. Springer.
+* Jurafsky, D. y Martin, J. H. (2026). *[Speech and Language Processing](https://web.stanford.edu/~jurafsky/slp3/)*, 3a ed., borrador en línea.
+
+## Licencia
+
+El material propio se distribuye con la [licencia MIT](LICENSE). No cubre lo que pertenece a terceros: los datos conservan
+las condiciones de sus fuentes, citadas en cada carpeta, y las figuras de libros reproducidas en las Notas de Clase, los
+derechos de sus autores y editoriales, citados al pie.

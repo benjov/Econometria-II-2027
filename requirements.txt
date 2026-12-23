@@ -1,0 +1,22 @@
+# Ambiente de los cuadernos de Econometría II
+# Python 3.10 o posterior
+# Instalar con:  pip install -r requirements.txt
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+matplotlib>=3.7
+seaborn>=0.12
+statsmodels>=0.14
+linearmodels>=6.0          # Clases 02 a 04
+scikit-learn>=1.3          # Clases 13 a 21
+openpyxl                   # Clase 18, acciones
+plotly                     # Clases 15 y 18
+imbalanced-learn           # Clase 19, árboles
+tslearn                    # Clase 18, acciones
+jupyterlab
+
+# Sólo para las redes neuronales de la Clase 19. En macOS conviene fijar 2.16.2:
+# tensorflow
+
+# Opcional, Clase 14:
+# rdrobust

@@ -77,11 +77,12 @@ Al menos **una** de éstas, y decir en el texto cuál se hizo:
 - [ ] Si un resultado contradice la literatura, el trabajo lo dice explícitamente y
       ofrece una explicación, en lugar de presentarlo sin comentario.
 
-## 7. El uso de IA está documentado
+## 7. El uso de IA, o su ausencia, está declarado
 
-- [ ] El trabajo declara **en qué se usó** un asistente de IA: escribir código,
-      depurar, redactar, buscar referencias.
-- [ ] **Toda cita bibliográfica fue verificada contra la fuente real.** Los modelos
+- [ ] El trabajo declara **si se usó** un asistente de IA y en qué: escribir código,
+      depurar, redactar, buscar referencias. «No se usó» es una declaración completa.
+- [ ] **Toda cita bibliográfica fue verificada contra la fuente real**, se haya usado IA o no.
+      Los modelos
       generativos producen referencias inexistentes con formato impecable: autores
       reales, revista real, título verosímil, año plausible, y el artículo no existe.
       Hay que abrir cada una.

@@ -5,9 +5,9 @@ ingeniosa que se le dice al modelo: es la especificación econométrica del trab
 tendría que escribirse igual si el código lo fuera a programar una persona.
 
 La tesis de la actividad es que **casi todo el trabajo intelectual está en llenar esta
-ficha**. Una vez llena, generar el código es mecánico —lo puede hacer un asistente, y
-lo hará bien—. Si la ficha está incompleta, ningún asistente lo va a suplir: va a
-elegir por nosotros y no va a decir que eligió.
+ficha**. Una vez llena, generar el código es mecánico —lo puede hacer un asistente
+o un compañero, y lo harán bien—. Si la ficha está incompleta, nadie lo va a suplir: van a
+elegir por nosotros y no van a decir que eligieron.
 
 ---
 
@@ -73,16 +73,17 @@ ln(totcost) = b0 + b1·ln(output) + b2·ln(plabor) + b3·ln(pfuel) + b4·ln(pkap
 
 ## Procedimiento de la actividad
 
-1. **Escribe el código tú primero**, o al menos su esqueleto: qué se lee, qué se
+1. **Escriba usted el código primero**, o al menos su esqueleto: qué se lee, qué se
    transforma, qué se estima, qué se imprime.
-2. **Pásale esta ficha a un asistente de IA** y pídele la implementación.
-3. **Compara** lo que produjo con `Escribir_Con_Especificacion.ipynb`, que está verificada. No
-   compares el estilo del código: compara los **números**.
-4. **Anota las diferencias** y clasifícalas:
+2. **Consiga una segunda implementación** a partir de esta ficha y de nada más: la de un
+   asistente de IA o la de un compañero que no haya visto su código. Las dos rutas valen igual.
+3. **Compare** lo que produjo con `Escribir_Con_Especificacion.ipynb`, que está verificada. No
+   compare el estilo del código: compare los **números**.
+4. **Anote las diferencias** y clasifíquelas:
    - ¿Diferencias de estilo, sin efecto en el resultado?
-   - ¿Decisiones que el asistente tomó y la ficha no especificaba?
+   - ¿Decisiones que la otra parte tomó y la ficha no especificaba?
    - ¿Errores que cambian un número?
-5. **Registra qué le faltó a la ficha.** Si el asistente tuvo que elegir algo, la
+5. **Registre qué le faltó a la ficha.** Si la otra parte tuvo que elegir algo, la
    especificación estaba incompleta. Ése es el hallazgo de la actividad, no el código.
 
 ## Lo que hay que observar en el resultado
@@ -107,7 +108,7 @@ eso es trabajo del economista.
 
 ## Ejercicio de extensión
 
-Escribe la ficha completa para uno de estos ejercicios, y luego genera el código a
+Escriba la ficha completa para uno de estos ejercicios, y luego obtenga el código a
 partir de ella:
 
 1. **Elección binaria** (`Clase_05`, cap. 7): logit de participación laboral con los

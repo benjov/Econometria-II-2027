@@ -14,19 +14,19 @@ El cuaderno informa la versión de Python y de cada biblioteca, y comprueba que 
 archivos de datos del curso estén donde deben. Devuelve un código de salida distinto
 de cero si falta algo.
 
-**La actividad no consiste en que el cuaderno salga todo en verde, sino en saber leerlo.** Anota, para
-tu propia máquina:
+**La actividad no consiste en que el cuaderno salga todo en verde, sino en saber leerlo.** Anote, para
+su propia máquina:
 
-1. Qué intérprete de Python estás usando (la ruta que imprime). Si tienes varios
+1. Qué intérprete de Python está usando (la ruta que imprime). Si tiene varios
    instalados —lo habitual en macOS— importa saber cuál.
-2. Qué versión de `pandas` y de `numpy` tienes. Guárdalas: cuando un resultado no se
+2. Qué versión de `pandas` y de `numpy` tiene. Guárdelas: cuando un resultado no se
    reproduzca, es el primer lugar donde hay que mirar.
-3. Si falta alguna biblioteca opcional, instálala sólo cuando la clase la pida.
+3. Si falta alguna biblioteca opcional, instálela sólo cuando la clase la pida.
 
 ## Buenas prácticas que se dan por establecidas desde aquí
 
 - **Rutas relativas, siempre.** Los cuadernos de esta carpeta usan
-  `../../Clase_04_DatosPanel/wage_panel.csv`, no una ruta absoluta con tu nombre de
+  `../../Clase_04_DatosPanel/wage_panel.csv`, no una ruta absoluta con su nombre de
   usuario. Es lo que permite que el cuaderno corra en otra máquina.
 - **Clonar el repositorio completo**, no descargar archivos sueltos desde la interfaz
   web de GitHub: los datos quedan junto a cada cuaderno y las rutas relativas

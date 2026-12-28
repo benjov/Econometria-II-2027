@@ -73,7 +73,7 @@ cd ~/proyecto-mi-equipo && git init
    que deban coincidir, o una identidad matemática comprobada. Decir en el texto cuál
    se hizo.
 5. **La [lista de verificación](../Clase_22_CodigoAsistidoPorIA/05_Reproducibilidad/lista_de_verificacion.md) de `05_Reproducibilidad` recorrida.** Se entrega marcada.
-6. **Declaración del uso de IA**: en qué se usó, y la confirmación de que toda
+6. **Declaración del uso de IA**: en qué se usó, o que no se usó, y la confirmación de que toda
    referencia bibliográfica fue verificada contra la fuente real.
 
 ## Cómo se evalúa
@@ -95,10 +95,11 @@ porque el primero no da manera de saber que es correcto.
 
 ## Sobre el uso de IA en el proyecto
 
-Está permitido y se espera. Las condiciones son tres:
+Está **permitido y no es obligatorio**. Un proyecto hecho sin IA se califica con la misma
+rúbrica y no pierde ni gana puntos por ello. Las condiciones son tres:
 
 1. **Se declara.** En qué se usó: escribir código, depurar, redactar, buscar
-   referencias.
+   referencias. Si no se usó, se dice así, y basta.
 2. **Cada integrante puede explicar cada línea** del código que entrega. Los
    profesores podrán pedir a cualquier integrante, en la defensa oral,
    que explique una línea concreta elegida al azar. Si no se puede explicar, no se entrega.

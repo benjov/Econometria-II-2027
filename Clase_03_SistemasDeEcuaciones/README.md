@@ -15,7 +15,7 @@ contamina los estimadores de todas—.
 
 | Cuaderno | Notas | Contenido |
 |---|:--:|---|
-| `Estimating Simultaneous Models.ipynb` | §4.2 y §4.6 | Sistemas por variables instrumentales: 2SLS, 3SLS y GMM eficiente |
+| `Estimating Simultaneous Models.ipynb` | §4.5 | Sistemas por variables instrumentales: 2SLS, 3SLS y GMM eficiente |
 | `SUR_Grunfeld.ipynb` | §4.4 | Sistemas aparentemente no relacionados |
 
 ### `Estimating Simultaneous Models.ipynb`

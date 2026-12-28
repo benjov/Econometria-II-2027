@@ -11,6 +11,10 @@ resultado. La teoría está en las [Notas de Clase](Notas/), y cada carpeta corr
 > repositorio. Lo que se aprende aquí es a **juzgar** si la respuesta es correcta. Por eso muchos cuadernos usan
 > datos simulados, donde el resultado verdadero se conoce, piden escribir una predicción antes de correr nada y
 > cierran con una respuesta de IA que contiene errores por encontrar.
+>
+> **Usar IA es opcional.** Todo el curso se puede hacer sin ella y sin perder puntos: las respuestas por auditar ya
+> vienen escritas, el código está completo y, donde una actividad propone consultar a un asistente, hay una ruta
+> equivalente con un compañero o con la documentación. Quien la use, lo declara y responde por el resultado.
 
 ## Temario y materiales
 
@@ -25,7 +29,33 @@ resultado. La teoría está en las [Notas de Clase](Notas/), y cada carpeta corr
 | 6 | Aprendizaje estadístico, texto y modelos de lenguaje | 11 y 12 | [`Clase_15`](Clase_15_AprendizajeEstadistico/) Lasso · [`16`](Clase_16_LogitML/) logit clasificador · [`17`](Clase_17_LogitOrdinalML/) logit ordinal en R · [`18`](Clase_18_Agrupamiento/) agrupamiento · [`19`](Clase_19_ArbolesYRedes/) árboles y redes · [`20`](Clase_20_DobleAprendizaje/) doble aprendizaje · [`21`](Clase_21_TextoYModelosDeLenguaje/) texto y modelos de lenguaje |
 
 La guía, la rúbrica y la plantilla del proyecto están en [`Proyecto_Final/`](Proyecto_Final/). La unidad 5 se imparte en
-este orden: 13, 11, 14 y 12. Son optativas la 17, la 18 y las redes neuronales de la 19. 
+este orden: 13, 11, 14 y 12. Son optativas la 17, la 18 y las redes neuronales de la 19.
+
+## Qué estudiar cada semana
+
+El número de carpeta no siempre es el orden de estudio. Éste es el orden del [programa](Notas/Programa_Econometria_II.pdf):
+
+| Semana | Tema | Notas | Cuadernos |
+|:--:|---|:--:|---|
+| 1 | MCO, DAG y variable omitida | 1 y 2 | [`Regresion_Lineal`](Clase_01_RegresionLineal/Regresion_Lineal.ipynb) · [`Variable_Omitida_Y_DAG`](Clase_01_RegresionLineal/Variable_Omitida_Y_DAG.ipynb) · [`Python_Esencial`](Clase_00_IntroduccionPython/Python_Esencial.ipynb), por su cuenta |
+| 2 | Variables instrumentales | 3 | [`Clase_02`](Clase_02_VariablesInstrumentales/) |
+| 3 | Sistemas de ecuaciones | 4 | [`SUR_Grunfeld`](Clase_03_SistemasDeEcuaciones/SUR_Grunfeld.ipynb) y [ecuaciones simultáneas](Clase_03_SistemasDeEcuaciones/) · apoyo: [`MCG`](Clase_01_RegresionLineal/MCG_Heterocedasticidad.ipynb) |
+| 4 y 5 | Datos panel | 5 | [`Clase_04`](Clase_04_DatosPanel/) |
+| 6 | Logit, probit y efectos marginales | 6 y 7 | [`Clase_05`](Clase_05_EleccionBinaria/) |
+| 7 | Multinomial, ordenado y conteo | 7 | [`06`](Clase_06_LogitMultinomial/) · [`07`](Clase_07_LogitOrdinal/) · [`08`](Clase_08_ModelosDeConteo/) |
+| 8 | Censura y selección | 8 | [`09`](Clase_09_SeleccionDeMuestra/) · [`10`](Clase_10_TruncamientoYCensura/) |
+| 9 | Selección en observables | 9, §9.2 | [`Clase_13`](Clase_13_SeleccionEnObservables/) |
+| 10 | Diferencia en diferencias y estudio de eventos | 9, §9.3 | [`Clase_11`](Clase_11_DiferenciaEnDiferencias/), los dos cuadernos |
+| 11 | Regresión discontinua | 9, §9.5 | [`Clase_14`](Clase_14_RegresionDiscontinua/) |
+| 12 | Control sintético | 9, §9.4 | [`Clase_12`](Clase_12_ControlSintetico/) |
+| 13 | Lasso, clasificación y árboles | 11 | [`15`](Clase_15_AprendizajeEstadistico/) · [`16`](Clase_16_LogitML/) · [`Arboles_Y_Bosques`](Clase_19_ArbolesYRedes/01_Arboles_Y_Bosques.ipynb) |
+| 14 | Doble aprendizaje automático | 11, §11.8 | [`Clase_20`](Clase_20_DobleAprendizaje/) |
+| 15 | Texto y modelos de lenguaje | 12 | [`Clase_21`](Clase_21_TextoYModelosDeLenguaje/) |
+
+Las actividades de la `Clase_22` tienen su propio [calendario](Clase_22_CodigoAsistidoPorIA/README.md#calendario-transversal).
+
+**Cómo usar los cuadernos.** Cada uno indica al inicio su unidad y la sección de las notas. Escriba su predicción antes de correr,
+y lea la salida antes que la «Lectura» que la sigue.
 
 ## Evaluación
 

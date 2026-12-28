@@ -15,8 +15,9 @@ una prueba F.
 
 | Cuaderno | Notas | Contenido |
 |---|:--:|---|
-| `Regresion_Lineal.ipynb` | caps. 1 y 2 | MCO sobre la función de costos: estimación, bondad de ajuste, inferencia |
-| `MCG_Heterocedasticidad.ipynb` | §4.3 | Mínimos Cuadrados Generalizados |
+| `Regresion_Lineal.ipynb` | §2.7 | MCO sobre la función de costos: estimación, bondad de ajuste, inferencia |
+| `Variable_Omitida_Y_DAG.ipynb` | §1.9 y cap. 2 | Qué se controla y qué no: confusor, mediador y colisionador; sesgo por variable omitida; errores agrupados. Datos simulados |
+| `MCG_Heterocedasticidad.ipynb` | §4.3 | Mínimos Cuadrados Generalizados (se puede dejar para la unidad 2) |
 
 ### `MCG_Heterocedasticidad.ipynb`
 
@@ -39,6 +40,13 @@ inferencia de MCO era inválida. Y MCG mueve además el punto estimado, llevando
 economías de escala de 1.39 a 1.25 — lo que sugiere que la forma Cobb-Douglas no ajusta
 igual en todo el rango de tamaños, que es justo la crítica que llevó a Christensen y
 Greene (1976) a la forma translogarítmica.
+
+### `Variable_Omitida_Y_DAG.ipynb`
+
+La misma regresión en tres mundos donde el efecto verdadero es 0.5. Controlar por $X$ corrige al confusor (de 1.00 a
+0.50), cambia la pregunta con el mediador (0.20) e invierte el signo con el colisionador (−0.25). En los tres casos $X$ es
+significativa y el $R^2$ sube: los datos no dicen cuál es cuál. Cierra con errores agrupados: si un programa se asigna
+por escuela, los errores clásicos «encuentran» un efecto inexistente en más de 40 % de las muestras.
 
 ## Datos
 

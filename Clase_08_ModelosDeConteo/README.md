@@ -7,7 +7,8 @@ Determinantes del número de hijos en Botsuana con los datos FERTIL2.
 Puntos de interés: la interpretación de los coeficientes como **semielasticidades**, y que
 la varianza no sea igual a la media. Aquí hay **sub**dispersión (cociente de 0.75): los estimadores puntuales siguen siendo
 consistentes, pero los errores estándar de Poisson quedan mal, de ahí los robustos. Si hubiera sobredispersión, una
-alternativa sería el modelo binomial negativo, que el cuaderno no estima.
+alternativa sería el modelo binomial negativo, que el cuaderno no estima. También se compara con MCO, que
+predice un número negativo de hijos en 368 de 4,358 casos.
 
 ## Cuaderno
 

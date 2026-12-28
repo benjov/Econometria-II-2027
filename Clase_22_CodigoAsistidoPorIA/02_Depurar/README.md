@@ -22,18 +22,19 @@ quejarse, y el resultado se reporta.
 
 ## Cómo trabajar cada uno
 
-1. **Ejecútalo y lee la salida completa.** Cada cuaderno termina con una pregunta o una
-   comprobación que apunta al problema sin resolverlo, y con una celda vacía para tu
+1. **Ejecútelo y lea la salida completa.** Cada cuaderno termina con una pregunta o una
+   comprobación que apunta al problema sin resolverlo, y con una celda vacía para su
    corrección.
-2. **Formula tu hipótesis** de qué está mal, antes de consultar a nadie.
-3. **Pídele a un asistente de IA que diagnostique.** Dale el cuaderno completo.
-4. **Verifica su respuesta** con evidencia del propio cuaderno —un número que imprima,
-   un objeto que puedas inspeccionar— y no por lo convincente que suene. En dos de los
+2. **Formule su hipótesis** de qué está mal, antes de consultar a nadie.
+3. **Busque un segundo diagnóstico.** Puede pedirlo a un asistente de IA, con el cuaderno
+   completo, o a un compañero que tampoco conozca la solución. Las dos rutas valen igual.
+4. **Verifique ese diagnóstico** con evidencia del propio cuaderno —un número que imprima,
+   un objeto que pueda inspeccionar— y no por lo convincente que suene. En dos de los
    cuatro casos el diagnóstico correcto exige mirar un objeto que el cuaderno no imprime
-   todavía; tendrás que agregar la línea.
-5. **Corrige, y comprueba que la corrección cambia el número.** Una corrección que no
+   todavía; tendrá que agregar la línea.
+5. **Corrija, y compruebe que la corrección cambia el número.** Una corrección que no
    mueve nada no era el problema.
-6. **Sólo entonces**, comparen con la solución que se discute en clase.
+6. **Sólo entonces**, compare con la solución que se discute en clase.
 
 ## Por qué estos cuatro
 
@@ -50,7 +51,7 @@ Para cada bug, entregar:
 | Diagnóstico | La línea culpable y el mecanismo |
 | Evidencia | El número o el objeto que confirma el diagnóstico |
 | Corrección | El cambio, y el número corregido |
-| ¿Lo detectó el asistente? | Sí / No / Parcialmente, con lo que dijo |
+| Segundo diagnóstico | De quién (asistente o compañero); si acertó: sí / no / en parte, con lo que dijo |
 
 La última columna es la que interesa para la discusión en clase.
 

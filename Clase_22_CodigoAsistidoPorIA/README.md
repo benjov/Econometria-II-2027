@@ -18,23 +18,31 @@ A diferencia del resto del repositorio, este material **no tiene respaldo en las
 de Clase**: no es teoría econométrica, es práctica de trabajo. Las notas se citan
 constantemente, pero el contenido es propio de esta carpeta.
 
-## Calendario transversal sugerido
+## ¿Hay que usar IA?
 
-| Semana aprox. | Se cubre en clase | Actividad |
+**No.** Usarla es opcional en todo el curso y no usarla no resta puntos. Lo que se aprende aquí es a
+especificar, verificar y reproducir, y eso hace falta con cualquier código: el propio, el de un
+compañero o el de un asistente.
+
+* Donde una actividad propone consultar a un asistente, indica una **ruta equivalente**: un compañero
+  que no conozca la solución, o la documentación. Se entrega y se califica lo mismo.
+* Los errores y las respuestas por auditar **ya están escritos** en los cuadernos.
+* Quien use IA lo declara y responde por el resultado igual que quien no la usó.
+
+## Calendario transversal
+
+| Semana | Se cubre en clase | Actividad |
 |:--:|---|---|
 | 1 | Presentación del curso, `Clase_00` | `00_Flujo_de_trabajo` |
-| 2–3 | Regresión lineal, `Clase_01` | `01_Escribir_con_especificacion` |
-| 4–5 | Variables instrumentales, `Clase_02` | `03_Explicar_y_optimizar` *(explicar)* |
-| 6–7 | Datos panel, `Clase_04` | `02_Depurar` *(bugs 02 y 04)* |
-| 6–7 | Datos panel, `Clase_04` | `03_Explicar_y_optimizar` *(optimizar)* |
-| 6–7 | Datos panel, `Clase_04` | `07_Datos_y_visualizacion` |
-| 9–10 | Elección binaria, `Clase_05` | `02_Depurar` *(bugs 01 y 03)* |
-| 9–10 | Elección binaria, `Clase_05` | `04_Verificar_resultados` *(catálogo)* |
-| con inferencia causal | Diferencia en diferencias, `Clase_11` | `04_Verificar_resultados` *(réplica)* |
-| con inferencia causal | Diferencia en diferencias, `Clase_11` | `05_Reproducibilidad` |
-| 14 en adelante | — | [`Proyecto_Final/`](../Proyecto_Final/), en la raíz del repositorio |
+| 1 | Regresión lineal, `Clase_01` | `01_Escribir_con_especificacion` |
+| 2 | Variables instrumentales, `Clase_02` | `02_Depurar` *(bug 02)* y `03_Explicar_y_optimizar` *(explicar)* |
+| 4 | Panel: efectos fijos, `Clase_04` | `02_Depurar` *(bug 04)* y `07_Datos_y_visualizacion` |
+| 5 | Panel: inferencia, `Clase_04` | `03_Explicar_y_optimizar` *(optimizar)* |
+| 6 | Logit y probit, `Clase_05` | `02_Depurar` *(bugs 01 y 03)* y `04_Verificar_resultados` *(catálogo)* |
+| 10 | Diferencia en diferencias, `Clase_11` | `04_Verificar_resultados` *(réplica)* y `05_Reproducibilidad` |
+| 10 a 16 | — | [`Proyecto_Final/`](../Proyecto_Final/), en la raíz del repositorio |
 
-Las semanas son orientativas y se ajustan al avance real del curso. Las dos actividades que usan
+Las semanas son las del [programa](../Notas/Programa_Econometria_II.pdf) y se ajustan al avance real del curso. No hay carpeta `06_`. Las dos actividades que usan
 Card y Krueger (1994) conviene hacerlas **antes del proyecto final**, cuya rúbrica exige verificación
 y reproducibilidad.
 
@@ -77,7 +85,7 @@ Los de `02_Depurar` terminan con una celda vacía donde va la corrección del al
 
 ## El hilo conductor
 
-Las siete actividades sostienen una sola tesis, que conviene enunciar de una vez:
+Las actividades sostienen una sola tesis, que conviene enunciar de una vez:
 
 > **Un asistente de IA es un buen programador y no es economista.** Escribe código
 > correcto con facilidad. No sabe qué signo espera la teoría, ni a qué nivel se agrupan

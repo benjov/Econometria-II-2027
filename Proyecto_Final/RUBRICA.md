@@ -115,11 +115,11 @@ enseña a evitar.
 
 ## Uso de IA
 
-Está permitido y se espera, en las tres condiciones de la [guía](README.md): **se declara**,
+Está permitido y no es obligatorio, con las tres condiciones de la [guía](README.md): **se declara**,
 **cada integrante puede explicar cada línea** del código entregado y **ningún número ni
 referencia sale de un modelo generativo**. Los profesores podrán pedir a cualquier
 integrante, en la defensa oral, que explique una parte concreta del código
-o de la interpretación. Usar IA no resta puntos; no poder explicar lo entregado, sí.
+o de la interpretación. Usar IA no resta puntos y no usarla tampoco; no poder explicar lo entregado, sí.
 
 ## Defensa oral (10 % del curso, individual)
 

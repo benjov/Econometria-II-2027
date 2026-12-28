@@ -6,8 +6,9 @@ Decisiones ocupacionales de hombres jóvenes con los datos de Keane y Wolpin (19
 elección es entre estudiar, quedarse en casa y trabajar.
 
 Puntos de interés: la normalización de la categoría base y por qué los coeficientes sólo se
-interpretan *en relación con ella*, el cálculo de los efectos marginales, y el supuesto de
-independencia de alternativas irrelevantes.
+interpretan *en relación con ella* (el coeficiente de la educación en «trabajo» es negativo y su
+efecto marginal, positivo), el cálculo de los efectos marginales, y el supuesto de independencia de
+alternativas irrelevantes, que se examina quitando una alternativa.
 
 ## Cuaderno
 

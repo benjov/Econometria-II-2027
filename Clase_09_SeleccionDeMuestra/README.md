@@ -10,7 +10,8 @@ Stata** (que usa estos mismos datos) y lo compara con MCO sobre la muestra de qu
 Puntos de interés: la restricción de exclusión (estado civil e hijos entran en la ecuación de
 selección, no en la de salarios); la prueba de `ρ = 0`, que es la prueba *z* del coeficiente de
 la razón inversa de Mills; el sentido del sesgo de MCO; y un error instructivo —intercambiar las
-dos ecuaciones al llamar a `Heckman` corre sin aviso y da ρ > 1—. Repetir la estimación sin
+dos ecuaciones al llamar a `Heckman` corre sin aviso y da ρ > 1—. El cuaderno muestra además los errores
+simulados de quienes trabajan, según su educación: ahí se ve el sesgo de selección. Repetir la estimación sin
 restricción de exclusión, para ver la colinealidad, es parte del ejercicio del cap. 8.
 
 ## Cuaderno

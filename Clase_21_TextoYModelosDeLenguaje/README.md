@@ -6,7 +6,7 @@
 |---|---|
 | `01_Texto_Como_Datos.ipynb` | tf-idf y similitud a mano; cuándo cambió el lenguaje de Banxico; cómo evaluar un clasificador de texto cuando importa el tiempo |
 | `02_Medir_Con_Un_Instrumento_Imperfecto.ipynb` | Sesgo y corrección con muestra validada: simulación y comunicados reales |
-| `guia_etiquetado.md` y `oraciones_para_validar.csv` | Actividad en equipo: etiquetar a mano y evaluar un modelo de lenguaje |
+| `guia_etiquetado.md` y `oraciones_para_validar.csv` | Actividad en equipo: etiquetar a mano y evaluar un instrumento: un modelo de lenguaje o, sin IA, un diccionario |
 
 **No se necesita ninguna cuenta ni clave** para correr los cuadernos.
 

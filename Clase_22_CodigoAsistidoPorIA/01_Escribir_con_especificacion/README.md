@@ -6,8 +6,9 @@
 
 Casi todo el trabajo intelectual de escribir código econométrico está en **especificar
 qué se quiere**, no en teclear. Una vez que la especificación está completa, producir
-el código es mecánico y un asistente de IA lo hace bien. Cuando la especificación está
-incompleta, el asistente **elige por nosotros y no avisa que eligió**.
+el código es mecánico: lo hace bien un asistente de IA o cualquier persona que programe.
+Cuando la especificación está incompleta, quien programa **elige por nosotros y no avisa que
+eligió**.
 
 Por eso la actividad no empieza pidiendo código: empieza pidiendo una ficha.
 
@@ -20,11 +21,13 @@ Por eso la actividad no empieza pidiendo código: empieza pidiendo una ficha.
 
 ## Procedimiento
 
-1. Lee `ficha_especificacion.md` y escribe tú el esqueleto del código.
-2. Pásale la ficha a un asistente y pídele la implementación.
-3. Compara los **números** contra `Escribir_Con_Especificacion.ipynb`, no el estilo del código.
-4. Clasifica cada diferencia: estilo / decisión no especificada / error.
-5. **Anota qué le faltó a la ficha.** Ése es el hallazgo, no el código.
+1. Lea `ficha_especificacion.md` y escriba usted el esqueleto del código.
+2. Consiga una segunda implementación a partir de la misma ficha y de nada más. Dos rutas
+   equivalentes: pedirla a un asistente de IA, o intercambiar fichas con un compañero que no
+   haya visto su código.
+3. Compare los **números** contra `Escribir_Con_Especificacion.ipynb`, no el estilo del código.
+4. Clasifique cada diferencia: estilo / decisión no especificada / error.
+5. **Anote qué le faltó a la ficha.** Ése es el hallazgo, no el código.
 
 ## Verificación
 

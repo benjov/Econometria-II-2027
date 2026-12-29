@@ -3,7 +3,7 @@
 `Programa_Econometria_II.pdf`: temario, alcance y evaluación del semestre 2027-II.
 
 `Notas-Econometria-UNAM.pdf`: documento único para **Econometría I y II**, con 12 capítulos y un apéndice de
-convergencia asintótica. Versión del 28 de diciembre de 2026, 441 páginas. Está en revisión permanente: descargue la más reciente.
+convergencia asintótica. Versión del 28 de diciembre de 2026, 449 páginas. Está en revisión permanente: descargue la más reciente.
 
 | Cap. | Tema | En Econometría II |
 |---:|---|---|

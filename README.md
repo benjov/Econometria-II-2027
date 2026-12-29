@@ -25,11 +25,12 @@ resultado. La teoría está en las [Notas de Clase](Notas/), y cada carpeta corr
 | 2 | Sistemas de ecuaciones | 4 | [`Clase_03`](Clase_03_SistemasDeEcuaciones/) |
 | 3 | Datos panel | 5 | [`Clase_04`](Clase_04_DatosPanel/) |
 | 4 | Modelos no lineales | 6 a 8 | [`Clase_05`](Clase_05_EleccionBinaria/) binaria · [`06`](Clase_06_LogitMultinomial/) multinomial · [`07`](Clase_07_LogitOrdinal/) ordinal · [`08`](Clase_08_ModelosDeConteo/) conteo · [`09`](Clase_09_SeleccionDeMuestra/) selección · [`10`](Clase_10_TruncamientoYCensura/) censura |
+| Optativo | Modelos de duración | 10 | [`Clase_23`](Clase_23_ModelosDeDuracion/) reincidencia: Kaplan-Meier, Weibull, Cox y tiempo discreto |
 | 5 | Inferencia causal | 9 | [`Clase_11`](Clase_11_DiferenciaEnDiferencias/) diferencia en diferencias · [`12`](Clase_12_ControlSintetico/) control sintético · [`13`](Clase_13_SeleccionEnObservables/) selección en observables · [`14`](Clase_14_RegresionDiscontinua/) regresión discontinua |
 | 6 | Aprendizaje estadístico, texto y modelos de lenguaje | 11 y 12 | [`Clase_15`](Clase_15_AprendizajeEstadistico/) Lasso · [`16`](Clase_16_LogitML/) logit clasificador · [`17`](Clase_17_LogitOrdinalML/) logit ordinal en R · [`18`](Clase_18_Agrupamiento/) agrupamiento · [`19`](Clase_19_ArbolesYRedes/) árboles y redes · [`20`](Clase_20_DobleAprendizaje/) doble aprendizaje · [`21`](Clase_21_TextoYModelosDeLenguaje/) texto y modelos de lenguaje |
 
 La guía, la rúbrica y la plantilla del proyecto están en [`Proyecto_Final/`](Proyecto_Final/). La unidad 5 se imparte en
-este orden: 13, 11, 14 y 12. Son optativas la 17, la 18 y las redes neuronales de la 19.
+este orden: 13, 11, 14 y 12. Son optativas la 17, la 18, las redes neuronales de la 19 y la 23.
 
 ## Qué estudiar cada semana
 
@@ -51,6 +52,8 @@ El número de carpeta no siempre es el orden de estudio. Éste es el orden del [
 | 13 | Lasso, clasificación y árboles | 11 | [`15`](Clase_15_AprendizajeEstadistico/) · [`16`](Clase_16_LogitML/) · [`Arboles_Y_Bosques`](Clase_19_ArbolesYRedes/01_Arboles_Y_Bosques.ipynb) |
 | 14 | Doble aprendizaje automático | 11, §11.8 | [`Clase_20`](Clase_20_DobleAprendizaje/) |
 | 15 | Texto y modelos de lenguaje | 12 | [`Clase_21`](Clase_21_TextoYModelosDeLenguaje/) |
+
+La [`Clase_23`](Clase_23_ModelosDeDuracion/), modelos de duración, no tiene semana asignada: es optativa y conviene leerla después de la semana 8.
 
 Las actividades de la `Clase_22` tienen su propio [calendario](Clase_22_CodigoAsistidoPorIA/README.md#calendario-transversal).
 

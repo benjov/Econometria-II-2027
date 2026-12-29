@@ -122,7 +122,7 @@ actividades se construyeron corriendo el código y no razonándolo:
 
 ## Referencias
 
-[Nerlove (1963)](https://openlibrary.org/works/OL17968536W);
+[Nerlove (1963)](https://econbiz.de/Record/measurement-in-economics-studies-in-mathematical-economics-and-econometrics-in-memory-of-yehuda-grunfeld-christ-carl/10000585357);
 [Mroz (1987)](https://doi.org/10.2307/1911029);
 [Acemoglu, Johnson y Robinson (2001)](https://doi.org/10.1257/aer.91.5.1369);
 [Vella y Verbeek (1998)](https://doi.org/10.1002/%28SICI%291099-1255%28199803/04%2913:2%3C163::AID-JAE460%3E3.0.CO;2-Y);

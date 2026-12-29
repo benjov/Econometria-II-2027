@@ -88,3 +88,6 @@ Calificaciones/
 # --- Salidas del documento de R ---------------------------------
 Clase_17_LogitOrdinalML/*.rds
 Clase_17_LogitOrdinalML/*.html
+
+# --- Clase 18: precios descargados de Yahoo (no se redistribuyen)
+Clase_18_Agrupamiento/05_Acciones/precios_actualizados.csv.gz

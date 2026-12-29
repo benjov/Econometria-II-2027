@@ -39,7 +39,7 @@ Los datos de Mroz se cargan desde `linearmodels`.
 [Tobin (1958)](https://doi.org/10.2307/1907382);
 [Cragg (1971)](https://doi.org/10.2307/1909582);
 [Mroz (1987)](https://doi.org/10.2307/1911029);
-[Wooldridge (2010)](https://openlibrary.org/isbn/9780262232586), cap. 17.
+[Wooldridge (2010)](https://mitpress.mit.edu/9780262232586/econometric-analysis-of-cross-section-and-panel-data/), cap. 17.
 
 ---
 Parte del curso de Econometría II, Facultad de Economía, UNAM.

@@ -28,12 +28,12 @@ Los datos de Grunfeld se cargan desde `statsmodels`, sin archivo local.
 ## Referencias
 
 [Vella y Verbeek (1998)](https://doi.org/10.1002/%28SICI%291099-1255%28199803/04%2913:2%3C163::AID-JAE460%3E3.0.CO;2-Y);
-[Grunfeld (1958)](https://eeecon.uibk.ac.at/~zeileis/grunfeld/);
+[Grunfeld (1958)](https://www.proquest.com/openview/780b28fe1f4a3db9ba0b24739e8a23cd/);
 [Kleiber y Zeileis (2010)](https://doi.org/10.1111/j.1468-0475.2010.00513.x);
 [Hausman (1978)](https://doi.org/10.2307/1913827);
 [Mundlak (1978)](https://doi.org/10.2307/1913646);
 [Breusch y Pagan (1980)](https://doi.org/10.2307/2297111);
-Baltagi, [*Econometric Analysis of Panel Data*](https://openlibrary.org/works/OL2747282W).
+Baltagi, [*Econometric Analysis of Panel Data*](https://doi.org/10.1007/978-3-030-53953-5).
 
 ---
 Parte del curso de Econometría II, Facultad de Economía, UNAM.

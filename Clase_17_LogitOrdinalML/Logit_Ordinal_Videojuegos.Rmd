@@ -425,6 +425,6 @@ data.frame(predict(OLM_01, newdata = setup_01, type = "class") )
 
 ## Fuentes y referencias
 
-**Datos.** `Datos_SEL.csv`: selección de una descarga de 2021 de [games-stats.com](https://games-stats.com/) sobre juegos de Steam. No proviene de un artículo publicado; el ingreso es una estimación del sitio.
+**Datos.** `Datos_SEL.csv`: elaboración propia de Benjamín Oliva, con información sobre juegos de Steam obtenida de [games-stats.com](https://games-stats.com/) en 2021. El ingreso es una estimación de ese sitio.
 
 - McCullagh, P. (1980). «Regression Models for Ordinal Data», *Journal of the Royal Statistical Society, Series B* 42(2): 109-127. [doi](https://doi.org/10.1111/j.2517-6161.1980.tb01109.x).

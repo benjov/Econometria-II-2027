@@ -79,10 +79,10 @@ los dos casos hay archivo local que descargar.
 [Zellner y Theil (1962)](https://doi.org/10.2307/1911287);
 [Hansen (1982)](https://doi.org/10.2307/1912775);
 [Zellner (1962)](https://doi.org/10.1080/01621459.1962.10480664);
-[Grunfeld (1958)](https://eeecon.uibk.ac.at/~zeileis/grunfeld/);
+[Grunfeld (1958)](https://www.proquest.com/openview/780b28fe1f4a3db9ba0b24739e8a23cd/);
 [Kleiber y Zeileis (2010)](https://doi.org/10.1111/j.1468-0475.2010.00513.x);
 [Breusch y Pagan (1980)](https://doi.org/10.2307/2297111);
-[Wooldridge (2010)](https://openlibrary.org/isbn/9780262232586).
+[Wooldridge (2010)](https://mitpress.mit.edu/9780262232586/econometric-analysis-of-cross-section-and-panel-data/).
 
 **Pruebas y cierre.** `SUR_Grunfeld` termina con una prueba de Wald **entre ecuaciones**: GM y Westinghouse no invierten con la misma regla.
 

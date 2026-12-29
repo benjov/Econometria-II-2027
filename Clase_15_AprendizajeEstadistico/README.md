@@ -10,7 +10,7 @@ modelo simple cuando hay más datos: con 600 empata, con 3,000 gana siempre.
 
 ## Cuaderno y datos
 
-`Lasso_Inmuebles.ipynb`. `Ventas.csv.gz`: anuncios de venta de un portal inmobiliario, mayo de 2020.
+`Lasso_Inmuebles.ipynb`. `Ventas.csv.gz`: anuncios de venta de un portal inmobiliario, mayo de 2020. Elaboración propia de Benjamín Oliva.
 Se quitaron el título, la descripción, la liga y la dirección de cada anuncio.
 
 ## Referencias

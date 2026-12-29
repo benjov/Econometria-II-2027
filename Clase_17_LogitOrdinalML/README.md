@@ -13,7 +13,7 @@ reseñas como regresores es circular; el documento lo señala.
 
 ## Archivos
 
-* `Logit_Ordinal_Videojuegos.Rmd` y `Datos_SEL.csv`.
+* `Logit_Ordinal_Videojuegos.Rmd` y `Datos_SEL.csv` (elaboración propia de Benjamín Oliva, con información de [games-stats.com](https://games-stats.com/) de 2021).
 * `App_AB/SimulApp.rmd`: se ejecuta con `rmarkdown::run("SimulApp.rmd")`.
 
 ## Referencias

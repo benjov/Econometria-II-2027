@@ -10,6 +10,7 @@ statsmodels>=0.14
 linearmodels>=6.0          # Clases 02 a 04
 scikit-learn>=1.3          # Clases 13 a 21
 openpyxl                   # Clase 18, acciones
+yfinance                   # Clase 18, descarga de precios (opcional)
 plotly                     # Clases 15 y 18
 imbalanced-learn           # Clase 19, árboles
 tslearn                    # Clase 18, acciones

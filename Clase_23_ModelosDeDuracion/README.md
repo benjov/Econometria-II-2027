@@ -43,7 +43,7 @@ El evento es el **regreso a prisión**, como en los trabajos de [Schmidt y Witte
 [Grambsch y Therneau (1994)](https://doi.org/10.1093/biomet/81.3.515);
 [Prentice y Gloeckler (1978)](https://doi.org/10.2307/2529588);
 [Heckman y Singer (1984)](https://doi.org/10.2307/1911491);
-[Wooldridge (2010)](https://openlibrary.org/isbn/9780262232586), cap. 22.
+[Wooldridge (2010)](https://mitpress.mit.edu/9780262232586/econometric-analysis-of-cross-section-and-panel-data/), cap. 22.
 
 ---
 Parte del curso de Econometría II, Facultad de Economía, UNAM.

@@ -14,7 +14,8 @@
 ## Origen de los materiales
 
 Los datos de `02` y `03` se publicaron en Kaggle (ligas en cada cuaderno). Los datos de `04` son de la [Secretaría de Salud](https://www.gob.mx/salud/documentos/datos-abiertos-bases-historicas-direccion-general-de-epidemiologia) y los de `06`, del
-[CENACE](https://www.cenace.gob.mx/Paginas/SIM/Reportes/PreEnerServConMDA.aspx). El archivo de `05` no registra de qué servicio se descargaron los precios.
+[CENACE](https://www.cenace.gob.mx/Paginas/SIM/Reportes/PreEnerServConMDA.aspx). Los precios de `05` son de [Yahoo Finance](https://finance.yahoo.com/):
+`Descargar_Precios_Yahoo.ipynb` enseña a obtenerlos, revisarlos y actualizarlos desde Python.
 
 ## Referencias
 

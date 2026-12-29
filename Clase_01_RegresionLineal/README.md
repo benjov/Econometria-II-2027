@@ -54,7 +54,7 @@ por escuela, los errores clásicos «encuentran» un efecto inexistente en más 
 
 ## Referencias
 
-[Nerlove (1963)](https://openlibrary.org/works/OL17968536W);
+[Nerlove (1963)](https://econbiz.de/Record/measurement-in-economics-studies-in-mathematical-economics-and-econometrics-in-memory-of-yehuda-grunfeld-christ-carl/10000585357);
 [Christensen y Greene (1976)](https://doi.org/10.1086/260470);
 [White (1980)](https://doi.org/10.2307/1912934);
 [MacKinnon y White (1985)](https://doi.org/10.1016/0304-4076%2885%2990158-7);

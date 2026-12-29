@@ -36,7 +36,10 @@ Los datos de Mroz se cargan desde `linearmodels`.
 
 ## Referencias
 
-Tobin (1958); Mroz (1987); Wooldridge (2010), cap. 17.
+[Tobin (1958)](https://doi.org/10.2307/1907382);
+[Cragg (1971)](https://doi.org/10.2307/1909582);
+[Mroz (1987)](https://doi.org/10.2307/1911029);
+[Wooldridge (2010)](https://openlibrary.org/isbn/9780262232586), cap. 17.
 
 ---
 Parte del curso de Econometría II, Facultad de Economía, UNAM.

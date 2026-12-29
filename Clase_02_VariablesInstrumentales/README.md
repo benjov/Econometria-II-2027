@@ -38,7 +38,11 @@ El cuaderno usa 1, 2 y 4; las demás quedan disponibles para los ejercicios del 
 
 ## Referencias
 
-Acemoglu, D., Johnson, S. y Robinson, J. A. (2001). The Colonial Origins of Comparative Development. *American Economic Review*, 91(5), 1369-1401. [doi:10.1257/aer.91.5.1369](https://doi.org/10.1257/aer.91.5.1369)
+[Acemoglu, Johnson y Robinson (2001)](https://doi.org/10.1257/aer.91.5.1369);
+[Staiger y Stock (1997)](https://doi.org/10.2307/2171753);
+[Hausman (1978)](https://doi.org/10.2307/1913827);
+[Sargan (1958)](https://doi.org/10.2307/1907619);
+[Anderson y Rubin (1949)](https://doi.org/10.1214/aoms/1177730090).
 
 ---
 Parte del curso de Econometría II, Facultad de Economía, UNAM.

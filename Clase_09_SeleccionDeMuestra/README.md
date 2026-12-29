@@ -29,7 +29,8 @@ estimación. Los datos reales de Mroz (1987) se cargan desde `linearmodels`.
 
 ## Referencias
 
-Heckman (1979).
+[Heckman (1979)](https://doi.org/10.2307/1912352);
+[Mroz (1987)](https://doi.org/10.2307/1911029).
 
 ---
 Parte del curso de Econometría II, Facultad de Economía, UNAM.

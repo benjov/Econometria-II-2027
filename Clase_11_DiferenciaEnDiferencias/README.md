@@ -25,7 +25,11 @@ con efectos fijos de estado y de año decir que no sirvió? Sí: con efectos de 
 
 ## Referencias
 
-Card y Krueger (1994); Bertrand, Duflo y Mullainathan (2004); Goodman-Bacon (2021); Callaway y Sant'Anna (2021); Roth (2022).
+[Card y Krueger (1994)](https://davidcard.berkeley.edu/papers/njmin-aer.pdf);
+[Goodman-Bacon (2021)](https://doi.org/10.1016/j.jeconom.2021.03.014);
+[Callaway y Sant'Anna (2021)](https://doi.org/10.1016/j.jeconom.2020.12.001);
+[Bertrand, Duflo y Mullainathan (2004)](https://doi.org/10.1162/003355304772839588);
+[Roth (2022)](https://doi.org/10.1257/aeri.20210236).
 
 ---
 Parte del curso de Econometría II, Facultad de Economía, UNAM.

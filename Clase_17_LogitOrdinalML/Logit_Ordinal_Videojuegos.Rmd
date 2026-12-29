@@ -422,3 +422,9 @@ data.frame(predict(OLM_01, newdata = setup_01, type = "class") )
 **Lo que no se puede concluir.** Que sirva para detectar grandes éxitos: reconoce a 22 % de los de 5 a 20 millones y a 15 % de los de más de 20. Tampoco que las etiquetas causen el ingreso. La base completa incluye los juegos con los que se estimó, así que su columna es algo optimista.
 
 **Lección.** El mismo modelo parece bueno o malo según la muestra y la medida. Reporte siempre la proporción de cada categoría, la regla ingenua y los aciertos **por clase**.
+
+## Fuentes y referencias
+
+**Datos.** `Datos_SEL.csv`: selección de una descarga de 2021 de [games-stats.com](https://games-stats.com/) sobre juegos de Steam. No proviene de un artículo publicado; el ingreso es una estimación del sitio.
+
+- McCullagh, P. (1980). «Regression Models for Ordinal Data», *Journal of the Royal Statistical Society, Series B* 42(2): 109-127. [doi](https://doi.org/10.1111/j.2517-6161.1980.tb01109.x).

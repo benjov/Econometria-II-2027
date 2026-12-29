@@ -17,7 +17,12 @@ diciembre de 2026, descargados de su sitio con `descarga_banxico.py`. `muestra_o
 
 ## Referencias
 
-Jurafsky y Martin (2026); Gentzkow, Kelly y Taddy (2019); Egami et al. (2023); Ludwig, Mullainathan y Rambachan (2025).
+[Spärck Jones (1972)](https://doi.org/10.1108/eb026526);
+[Gentzkow, Kelly y Taddy (2019)](https://doi.org/10.1257/jel.20181020);
+[Ludwig, Mullainathan y Rambachan (2025)](https://arxiv.org/abs/2412.07031);
+[Egami et al. (2023)](https://arxiv.org/abs/2306.04746);
+[Angelopoulos et al. (2023)](https://doi.org/10.1126/science.adi6000);
+[Jurafsky y Martin (2026)](https://web.stanford.edu/~jurafsky/slp3/).
 
 ---
 Parte del curso de Econometría II, Facultad de Economía, UNAM.

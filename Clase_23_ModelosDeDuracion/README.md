@@ -5,7 +5,7 @@
 No entra en el calendario semanal. Sirve a quien necesite analizar cuánto tarda en ocurrir un evento, por ejemplo en su proyecto. Conviene
 estudiar antes [`Maxima_Verosimilitud`](../Clase_05_EleccionBinaria/Maxima_Verosimilitud.ipynb).
 
-`Modelos_De_Duracion.ipynb` pregunta si un programa de trabajo en prisión se asocia con menos reincidencia y si el riesgo de un nuevo arresto
+`Modelos_De_Duracion.ipynb` pregunta si un programa de trabajo en prisión se asocia con menos reincidencia y si el riesgo de regresar
 cambia con el tiempo en libertad:
 
 1. Censura: por qué fallan los dos atajos, y Kaplan-Meier programado a mano.
@@ -31,11 +31,19 @@ biblioteca `wooldridge` de Python (conjunto `recid`), reducido a las columnas us
 | `alcohol`, `drugs` | problemas con el alcohol; antecedentes de drogas |
 | `black`, `married`, `educ`, `age` | afroamericano; casado; años de escolaridad; edad en **meses** |
 
-Los libros de Wooldridge describen el evento como un nuevo arresto; la etiqueta del archivo dice «regreso» (*time until return*).
+El evento es el **regreso a prisión**, como en los trabajos de [Schmidt y Witte](https://www.nber.org/papers/w2445); algunos libros de texto dicen «arresto».
 
 ## Referencias
 
-Chung, Schmidt y Witte (1991), *Journal of Quantitative Criminology* 7, 59-98; Cox (1972); Kaplan y Meier (1958); Wooldridge (2010), cap. 22.
+[Chung, Schmidt y Witte (1991)](https://doi.org/10.1007/BF01083132);
+[Schmidt y Witte (1989)](https://doi.org/10.1016/0304-4076%2889%2990034-1);
+[Kaplan y Meier (1958)](https://doi.org/10.1080/01621459.1958.10501452);
+[Mantel (1966)](https://pubmed.ncbi.nlm.nih.gov/5910392/);
+[Cox (1972)](https://doi.org/10.1111/j.2517-6161.1972.tb00899.x);
+[Grambsch y Therneau (1994)](https://doi.org/10.1093/biomet/81.3.515);
+[Prentice y Gloeckler (1978)](https://doi.org/10.2307/2529588);
+[Heckman y Singer (1984)](https://doi.org/10.2307/1911491);
+[Wooldridge (2010)](https://openlibrary.org/isbn/9780262232586), cap. 22.
 
 ---
 Parte del curso de Econometría II, Facultad de Economía, UNAM.

@@ -20,12 +20,14 @@ que el signo del efecto marginal sobre las **categorías intermedias es ambiguo*
 
 ## Datos
 
-`Datos.csv` — videojuegos con sus etiquetas e ingresos.
+`Datos.csv` — videojuegos con sus etiquetas e ingresos, descarga de 2021 de [games-stats.com](https://games-stats.com/).
 El archivo `OLM_01_model.pkl` lo genera el propio cuaderno y no se versiona.
 
 ## Referencias
 
-Greene (2012), cap. 18.
+[McCullagh (1980)](https://doi.org/10.1111/j.2517-6161.1980.tb01109.x);
+[Brant (1990)](https://doi.org/10.2307/2532457);
+[Greene (2012)](https://openlibrary.org/works/OL3291835W), cap. 18.
 
 ---
 Parte del curso de Econometría II, Facultad de Economía, UNAM.

@@ -29,7 +29,9 @@ resultado, y por eso el modelo que se reporta no la incluye.
 
 ## Referencias
 
-Mroz (1987).
+[Mroz (1987)](https://doi.org/10.2307/1911029);
+[Ramsey (1969)](https://doi.org/10.1111/j.2517-6161.1969.tb00796.x);
+[White (1980)](https://doi.org/10.2307/1912934).
 
 ---
 Parte del curso de Econometría II, Facultad de Economía, UNAM.

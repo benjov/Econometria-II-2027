@@ -13,7 +13,16 @@ instale la versión 2.16.2: es la que se usó para verificarlos. En Google Colab
 
 ## Datos
 
-`titanic.csv` (curso CS109, Stanford) y `diabetes.csv` (Pima Indians Diabetes).
+`titanic.csv` ([curso CS109, Stanford](https://web.stanford.edu/class/archive/cs/cs109/cs109.1166/problem12.html)) y `diabetes.csv` (Pima Indians Diabetes; Smith et al., 1988).
+
+## Referencias
+
+[Breiman et al. (1984)](https://doi.org/10.1201/9781315139470);
+[Breiman (2001)](https://doi.org/10.1023/A:1010933404324);
+[Smith et al. (1988)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2245318/);
+[Rumelhart, Hinton y Williams (1986)](https://doi.org/10.1038/323533a0);
+[Kingma y Ba (2014)](https://arxiv.org/abs/1412.6980);
+[LeCun et al. (1998)](https://doi.org/10.1109/5.726791).
 
 ---
 Parte del curso de Econometría II, Facultad de Economía, UNAM.

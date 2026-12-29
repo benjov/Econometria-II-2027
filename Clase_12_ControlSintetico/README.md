@@ -20,7 +20,9 @@ alcanzable es 1/(J+1).
 
 ## Referencias
 
-Abadie, Diamond y Hainmueller (2010); Abadie (2021).
+[Abadie, Diamond y Hainmueller (2010)](https://doi.org/10.1198/jasa.2009.ap08746);
+[Abadie, Diamond y Hainmueller (2015)](https://doi.org/10.1111/ajps.12116);
+[Abadie (2021)](https://doi.org/10.1257/jel.20191450).
 
 ---
 Parte del curso de Econometría II, Facultad de Economía, UNAM.

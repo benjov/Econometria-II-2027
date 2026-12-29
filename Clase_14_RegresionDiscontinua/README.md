@@ -14,7 +14,10 @@ cobertura, y unos cuantos estudiantes que logran cambiar su calificación duplic
 
 ## Referencias
 
-Calonico, Cattaneo y Titiunik (2014); McCrary (2008); Gelman e Imbens (2019).
+[Thistlethwaite y Campbell (1960)](https://doi.org/10.1037/h0044319);
+[Calonico, Cattaneo y Titiunik (2014)](https://doi.org/10.3982/ECTA11757);
+[McCrary (2008)](https://doi.org/10.1016/j.jeconom.2007.05.005);
+[Gelman e Imbens (2019)](https://doi.org/10.1080/07350015.2017.1366909).
 
 ---
 Parte del curso de Econometría II, Facultad de Economía, UNAM.

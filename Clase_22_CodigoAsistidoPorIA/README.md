@@ -120,6 +120,16 @@ actividades se construyeron corriendo el código y no razonándolo:
   aumenta el de `tratado` (1.22 → 1.48). La dirección depende de si el regresor varía
   dentro o entre conglomerados.
 
+## Referencias
+
+[Nerlove (1963)](https://openlibrary.org/works/OL17968536W);
+[Mroz (1987)](https://doi.org/10.2307/1911029);
+[Acemoglu, Johnson y Robinson (2001)](https://doi.org/10.1257/aer.91.5.1369);
+[Vella y Verbeek (1998)](https://doi.org/10.1002/%28SICI%291099-1255%28199803/04%2913:2%3C163::AID-JAE460%3E3.0.CO;2-Y);
+[Card y Krueger (1994)](https://davidcard.berkeley.edu/papers/njmin-aer.pdf);
+[Staiger y Stock (1997)](https://doi.org/10.2307/2171753);
+[Bertrand, Duflo y Mullainathan (2004)](https://doi.org/10.1162/003355304772839588).
+
 ---
 Parte del curso de Econometría II, Facultad de Economía, UNAM.
 Ver el [README principal](../README.md) para la correspondencia entre temario, notas y código.

@@ -19,11 +19,14 @@ respuesta con modelos más flexibles.
 
 ## Datos
 
-`FERTIL2.DTA` — mujeres en Botsuana, Wooldridge.
+`FERTIL2.DTA` — mujeres en Botsuana, [encuesta de salud familiar de 1988](https://dhsprogram.com/publications/publication-FR3-DHS-Final-Reports.cfm).
 
 ## Referencias
 
-Wooldridge (2010), cap. 18.
+[Cameron y Trivedi (1990)](https://doi.org/10.1016/0304-4076%2890%2990014-K);
+[Gourieroux, Monfort y Trognon (1984)](https://doi.org/10.2307/1913472);
+[Ramsey (1969)](https://doi.org/10.1111/j.2517-6161.1969.tb00796.x);
+[Wooldridge (2010)](https://openlibrary.org/isbn/9780262232586), cap. 18.
 
 ---
 Parte del curso de Econometría II, Facultad de Economía, UNAM.

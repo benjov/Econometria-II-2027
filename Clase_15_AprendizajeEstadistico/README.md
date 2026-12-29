@@ -13,6 +13,10 @@ modelo simple cuando hay más datos: con 600 empata, con 3,000 gana siempre.
 `Lasso_Inmuebles.ipynb`. `Ventas.csv.gz`: anuncios de venta de un portal inmobiliario, mayo de 2020.
 Se quitaron el título, la descripción, la liga y la dirección de cada anuncio.
 
+## Referencias
+
+[Tibshirani (1996)](https://doi.org/10.1111/j.2517-6161.1996.tb02080.x).
+
 ---
 Parte del curso de Econometría II, Facultad de Economía, UNAM.
 Ver el [README principal](../README.md) para la correspondencia completa entre temario, notas y código.

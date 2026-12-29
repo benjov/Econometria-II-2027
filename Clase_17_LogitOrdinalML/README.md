@@ -16,6 +16,10 @@ reseñas como regresores es circular; el documento lo señala.
 * `Logit_Ordinal_Videojuegos.Rmd` y `Datos_SEL.csv`.
 * `App_AB/SimulApp.rmd`: se ejecuta con `rmarkdown::run("SimulApp.rmd")`.
 
+## Referencias
+
+[McCullagh (1980)](https://doi.org/10.1111/j.2517-6161.1980.tb01109.x).
+
 ---
 Parte del curso de Econometría II, Facultad de Economía, UNAM.
 Ver el [README principal](../README.md) para la correspondencia completa entre temario, notas y código.

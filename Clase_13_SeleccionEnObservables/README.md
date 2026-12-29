@@ -15,7 +15,11 @@ una variable omitida**.
 
 ## Referencias
 
-Rosenbaum y Rubin (1983); Abadie e Imbens (2006, 2008).
+[Rosenbaum y Rubin (1983)](https://doi.org/10.1093/biomet/70.1.41);
+[Horvitz y Thompson (1952)](https://doi.org/10.1080/01621459.1952.10483446);
+[Robins, Rotnitzky y Zhao (1994)](https://doi.org/10.1080/01621459.1994.10476818);
+[Abadie e Imbens (2008)](https://doi.org/10.3982/ECTA6474);
+[Abadie e Imbens (2006)](https://doi.org/10.1111/j.1468-0262.2006.00655.x).
 
 ---
 Parte del curso de Econometría II, Facultad de Economía, UNAM.

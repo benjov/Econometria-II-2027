@@ -75,8 +75,14 @@ los dos casos hay archivo local que descargar.
 
 ## Referencias
 
-Mroz (1987). Zellner (1962); Grunfeld (1958); Breusch y Pagan (1980);
-Kleiber y Zeileis (2010).
+[Mroz (1987)](https://doi.org/10.2307/1911029);
+[Zellner y Theil (1962)](https://doi.org/10.2307/1911287);
+[Hansen (1982)](https://doi.org/10.2307/1912775);
+[Zellner (1962)](https://doi.org/10.1080/01621459.1962.10480664);
+[Grunfeld (1958)](https://eeecon.uibk.ac.at/~zeileis/grunfeld/);
+[Kleiber y Zeileis (2010)](https://doi.org/10.1111/j.1468-0475.2010.00513.x);
+[Breusch y Pagan (1980)](https://doi.org/10.2307/2297111);
+[Wooldridge (2010)](https://openlibrary.org/isbn/9780262232586).
 
 **Pruebas y cierre.** `SUR_Grunfeld` termina con una prueba de Wald **entre ecuaciones**: GM y Westinghouse no invierten con la misma regla.
 

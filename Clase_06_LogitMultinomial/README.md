@@ -22,7 +22,10 @@ alternativas irrelevantes, que se examina quitando una alternativa.
 
 ## Referencias
 
-Keane y Wolpin (1997).
+[Keane y Wolpin (1997)](https://doi.org/10.1086/262080);
+[McFadden (1974)](https://eml.berkeley.edu/reprints/mcfadden/zarembka.pdf);
+[Hausman y McFadden (1984)](https://doi.org/10.2307/1910997);
+[Wooldridge (2010)](https://openlibrary.org/isbn/9780262232586), cap. 15.
 
 ---
 Parte del curso de Econometría II, Facultad de Economía, UNAM.

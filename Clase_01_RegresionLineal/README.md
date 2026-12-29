@@ -54,7 +54,12 @@ por escuela, los errores clásicos «encuentran» un efecto inexistente en más 
 
 ## Referencias
 
-Nerlove (1963); Christensen y Greene (1976); White (1980).
+[Nerlove (1963)](https://openlibrary.org/works/OL17968536W);
+[Christensen y Greene (1976)](https://doi.org/10.1086/260470);
+[White (1980)](https://doi.org/10.2307/1912934);
+[MacKinnon y White (1985)](https://doi.org/10.1016/0304-4076%2885%2990158-7);
+[Breusch y Pagan (1979)](https://doi.org/10.2307/1911963);
+[Pearl (1995)](https://doi.org/10.1093/biomet/82.4.669).
 
 ---
 Parte del curso de Econometría II, Facultad de Economía, UNAM.

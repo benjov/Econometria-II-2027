@@ -1,7 +1,7 @@
 # Rúbrica del proyecto final
 
 **Econometría II · Facultad de Economía, UNAM · Semestre 2027-II**
-Equipos de 2 a 3 personas · esta rúbrica califica el trabajo escrito (20 % del curso) ·
+Equipos de 2 a 3 personas · esta rúbrica califica el trabajo final ·
 Entrega: **viernes 28 de mayo de 2027, 23:59 h**
 
 El proyecto se resuelve con los métodos del curso (ver el alcance en la [guía](README.md)). Se
@@ -118,19 +118,8 @@ enseña a evitar.
 Está permitido y no es obligatorio, con las tres condiciones de la [guía](README.md): **se declara**,
 **cada integrante puede explicar cada línea** del código entregado y **ningún número ni
 referencia sale de un modelo generativo**. Los profesores podrán pedir a cualquier
-integrante, en la defensa oral, que explique una parte concreta del código
+integrante que explique una parte concreta del código
 o de la interpretación. Usar IA no resta puntos y no usarla tampoco; no poder explicar lo entregado, sí.
-
-## Defensa oral (10 % del curso, individual)
-
-Cada integrante contesta preguntas sobre una parte del trabajo elegida al azar, la haya hecho o no.
-
-| Puntos | Qué se escucha |
-|:--:|---|
-| 9–10 | Explica qué hace el código y por qué; dice qué cambiaría su conclusión; responde a una variante («¿y si agrupara por estado?») |
-| 6–8 | Explica lo que se hizo, pero no por qué, o no anticipa qué pasaría con un cambio |
-| 3–5 | Repite el texto entregado sin poder explicarlo |
-| 0–2 | No reconoce el trabajo |
 
 ## Calificación del equipo
 

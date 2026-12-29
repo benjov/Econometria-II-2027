@@ -29,20 +29,20 @@ compañero o el de un asistente.
 * Los errores y las respuestas por auditar **ya están escritos** en los cuadernos.
 * Quien use IA lo declara y responde por el resultado igual que quien no la usó.
 
-## Calendario transversal
+## Orden transversal
 
-| Semana | Se cubre en clase | Actividad |
-|:--:|---|---|
-| 1 | Presentación del curso, `Clase_00` | `00_Flujo_de_trabajo` |
-| 1 | Regresión lineal, `Clase_01` | `01_Escribir_con_especificacion` |
-| 2 | Variables instrumentales, `Clase_02` | `02_Depurar` *(bug 02)* y `03_Explicar_y_optimizar` *(explicar)* |
-| 4 | Panel: efectos fijos, `Clase_04` | `02_Depurar` *(bug 04)* y `07_Datos_y_visualizacion` |
-| 5 | Panel: inferencia, `Clase_04` | `03_Explicar_y_optimizar` *(optimizar)* |
-| 6 | Logit y probit, `Clase_05` | `02_Depurar` *(bugs 01 y 03)* y `04_Verificar_resultados` *(catálogo)* |
-| 10 | Diferencia en diferencias, `Clase_11` | `04_Verificar_resultados` *(réplica)* y `05_Reproducibilidad` |
-| 10 a 16 | — | [`Proyecto_Final/`](../Proyecto_Final/), en la raíz del repositorio |
+| Se cubre en clase | Actividad |
+|---|---|
+| Presentación del curso, `Clase_00` | `00_Flujo_de_trabajo` |
+| Regresión lineal, `Clase_01` | `01_Escribir_con_especificacion` |
+| Variables instrumentales, `Clase_02` | `02_Depurar` *(bug 02)* y `03_Explicar_y_optimizar` *(explicar)* |
+| Panel: efectos fijos, `Clase_04` | `02_Depurar` *(bug 04)* y `07_Datos_y_visualizacion` |
+| Panel: inferencia, `Clase_04` | `03_Explicar_y_optimizar` *(optimizar)* |
+| Logit y probit, `Clase_05` | `02_Depurar` *(bugs 01 y 03)* y `04_Verificar_resultados` *(catálogo)* |
+| Diferencia en diferencias, `Clase_11` | `04_Verificar_resultados` *(réplica)* y `05_Reproducibilidad` |
+| Al preparar el trabajo final | [`Proyecto_Final/`](../Proyecto_Final/), en la raíz del repositorio |
 
-Las semanas son las del [programa](../Notas/Programa_Econometria_II.pdf) y se ajustan al avance real del curso. No hay carpeta `06_`. Las dos actividades que usan
+Cada actividad se hace sólo si el tema se ve en clase. No hay carpeta `06_`. Las dos actividades que usan
 Card y Krueger (1994) conviene hacerlas **antes del proyecto final**, cuya rúbrica exige verificación
 y reproducibilidad.
 

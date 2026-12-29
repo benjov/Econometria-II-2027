@@ -1,6 +1,6 @@
-# Proyecto final
+# Trabajo final
 
-Equipos de 2 a 3 personas · **35 % de la calificación** ·
+Equipos de 2 a 3 personas · **50 % de la calificación** ·
 Entrega: **viernes 28 de mayo de 2027, 23:59 h** ·
 [Rúbrica detallada](RUBRICA.md)
 
@@ -10,7 +10,7 @@ que otra persona debe poder ejecutar y verificar.
 
 ## Alcance
 
-El proyecto se resuelve con uno de estos bloques, o con una combinación. La regresión lineal y las
+El proyecto se resuelve con uno de estos bloques, o con una combinación, aunque el tema no se haya alcanzado a ver en clase. La regresión lineal y las
 variables instrumentales son el punto de partida, no el tema del proyecto.
 
 | Bloque | Métodos | Notas | Cuadernos |
@@ -29,11 +29,10 @@ mano una muestra sorteada y reportar las tasas de error por grupo (notas, §12.3
 
 ## Etapas
 
-| Etapa | Peso en el curso | Fecha |
-|---|:--:|---|
-| **Propuesta**, una página: pregunta, datos ya abiertos, supuesto de identificación y qué lo violaría | 5 % | semana del 12 de abril |
-| **Trabajo escrito y repositorio**, con la [rúbrica](RUBRICA.md) | 20 % | 28 de mayo |
-| **Defensa oral**, unos quince minutos por equipo, calificación individual | 10 % | 1 al 11 de junio |
+| Etapa | Fecha |
+|---|---|
+| **Propuesta**, una página: pregunta, datos ya abiertos, supuesto de identificación y qué lo violaría. Es un avance para recibir comentarios; no se califica | después del examen; se acuerda en clase |
+| **Trabajo escrito y repositorio**, con la [rúbrica](RUBRICA.md) | 28 de mayo de 2027 |
 
 ## Qué se entrega
 
@@ -101,7 +100,7 @@ rúbrica y no pierde ni gana puntos por ello. Las condiciones son tres:
 1. **Se declara.** En qué se usó: escribir código, depurar, redactar, buscar
    referencias. Si no se usó, se dice así, y basta.
 2. **Cada integrante puede explicar cada línea** del código que entrega. Los
-   profesores podrán pedir a cualquier integrante, en la defensa oral,
+   profesores podrán pedir a cualquier integrante
    que explique una línea concreta elegida al azar. Si no se puede explicar, no se entrega.
 3. **Ningún número sale de un modelo generativo.** Los números salen de correr código
    sobre datos. Ninguna referencia se cita sin haberla abierto.

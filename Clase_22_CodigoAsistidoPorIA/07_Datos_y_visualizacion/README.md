@@ -48,4 +48,4 @@ El cuaderno escribe en `resultados/`, que **no se versiona**: se regenera al eje
 
 ---
 Parte del curso de Econometría II, Facultad de Economía, UNAM.
-Ver el [README de la carpeta](../README.md) para el calendario de actividades.
+Ver el [README de la carpeta](../README.md) para el orden de las actividades.

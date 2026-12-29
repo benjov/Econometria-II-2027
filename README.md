@@ -32,49 +32,49 @@ resultado. La teoría está en las [Notas de Clase](Notas/), y cada carpeta corr
 La guía, la rúbrica y la plantilla del proyecto están en [`Proyecto_Final/`](Proyecto_Final/). La unidad 5 se imparte en
 este orden: 13, 11, 14 y 12. Son optativas la 17, la 18, las redes neuronales de la 19 y la 23.
 
-## Qué estudiar cada semana
+## En qué orden estudiar
 
-El número de carpeta no siempre es el orden de estudio. Éste es el orden del [programa](Notas/Programa_Econometria_II.pdf):
+**El material es más amplio de lo que cabe en un semestre.** Al inicio se hace un diagnóstico del grupo, y con él se decide por
+dónde empezar y hasta qué tema llegar. Lo que no se vea en clase queda como consulta y puede usarse en el trabajo final.
 
-| Semana | Tema | Notas | Cuadernos |
+El número de carpeta no siempre es el orden de estudio. Éste es el orden sugerido:
+
+| Orden | Tema | Notas | Cuadernos |
 |:--:|---|:--:|---|
 | 1 | MCO, DAG y variable omitida | 1 y 2 | [`Regresion_Lineal`](Clase_01_RegresionLineal/Regresion_Lineal.ipynb) · [`Variable_Omitida_Y_DAG`](Clase_01_RegresionLineal/Variable_Omitida_Y_DAG.ipynb) · [`Python_Esencial`](Clase_00_IntroduccionPython/Python_Esencial.ipynb), por su cuenta |
 | 2 | Variables instrumentales | 3 | [`Clase_02`](Clase_02_VariablesInstrumentales/) |
 | 3 | Sistemas de ecuaciones | 4 | [`SUR_Grunfeld`](Clase_03_SistemasDeEcuaciones/SUR_Grunfeld.ipynb) y [ecuaciones simultáneas](Clase_03_SistemasDeEcuaciones/) · apoyo: [`MCG`](Clase_01_RegresionLineal/MCG_Heterocedasticidad.ipynb) |
-| 4 y 5 | Datos panel | 5 | [`Clase_04`](Clase_04_DatosPanel/) |
-| 6 | Máxima verosimilitud y sus pruebas; logit y probit | 6 y 7 | [`Maxima_Verosimilitud`](Clase_05_EleccionBinaria/Maxima_Verosimilitud.ipynb) · [`Modelos_Eleccion_Binaria`](Clase_05_EleccionBinaria/Modelos_Eleccion_Binaria.ipynb) |
-| 7 | Multinomial, ordenado y conteo | 7 | [`06`](Clase_06_LogitMultinomial/) · [`07`](Clase_07_LogitOrdinal/) · [`08`](Clase_08_ModelosDeConteo/) |
-| 8 | Censura y selección | 8 | [`09`](Clase_09_SeleccionDeMuestra/) · [`10`](Clase_10_TruncamientoYCensura/) |
-| 9 | Selección en observables | 9, §9.2 | [`Clase_13`](Clase_13_SeleccionEnObservables/) |
-| 10 | Diferencia en diferencias y estudio de eventos | 9, §9.3 | [`Clase_11`](Clase_11_DiferenciaEnDiferencias/), los dos cuadernos |
-| 11 | Regresión discontinua | 9, §9.5 | [`Clase_14`](Clase_14_RegresionDiscontinua/) |
-| 12 | Control sintético | 9, §9.4 | [`Clase_12`](Clase_12_ControlSintetico/) |
-| 13 | Lasso, clasificación y árboles | 11 | [`15`](Clase_15_AprendizajeEstadistico/) · [`16`](Clase_16_LogitML/) · [`Arboles_Y_Bosques`](Clase_19_ArbolesYRedes/01_Arboles_Y_Bosques.ipynb) |
-| 14 | Doble aprendizaje automático | 11, §11.8 | [`Clase_20`](Clase_20_DobleAprendizaje/) |
-| 15 | Texto y modelos de lenguaje | 12 | [`Clase_21`](Clase_21_TextoYModelosDeLenguaje/) |
+| 4 | Datos panel | 5 | [`Clase_04`](Clase_04_DatosPanel/) |
+| 5 | Máxima verosimilitud y sus pruebas; logit y probit | 6 y 7 | [`Maxima_Verosimilitud`](Clase_05_EleccionBinaria/Maxima_Verosimilitud.ipynb) · [`Modelos_Eleccion_Binaria`](Clase_05_EleccionBinaria/Modelos_Eleccion_Binaria.ipynb) |
+| 6 | Multinomial, ordenado y conteo | 7 | [`06`](Clase_06_LogitMultinomial/) · [`07`](Clase_07_LogitOrdinal/) · [`08`](Clase_08_ModelosDeConteo/) |
+| 7 | Censura y selección | 8 | [`09`](Clase_09_SeleccionDeMuestra/) · [`10`](Clase_10_TruncamientoYCensura/) |
+| 8 | Selección en observables | 9, §9.2 | [`Clase_13`](Clase_13_SeleccionEnObservables/) |
+| 9 | Diferencia en diferencias y estudio de eventos | 9, §9.3 | [`Clase_11`](Clase_11_DiferenciaEnDiferencias/), los dos cuadernos |
+| 10 | Regresión discontinua | 9, §9.5 | [`Clase_14`](Clase_14_RegresionDiscontinua/) |
+| 11 | Control sintético | 9, §9.4 | [`Clase_12`](Clase_12_ControlSintetico/) |
+| 12 | Lasso, clasificación y árboles | 11 | [`15`](Clase_15_AprendizajeEstadistico/) · [`16`](Clase_16_LogitML/) · [`Arboles_Y_Bosques`](Clase_19_ArbolesYRedes/01_Arboles_Y_Bosques.ipynb) |
+| 13 | Doble aprendizaje automático | 11, §11.8 | [`Clase_20`](Clase_20_DobleAprendizaje/) |
+| 14 | Texto y modelos de lenguaje | 12 | [`Clase_21`](Clase_21_TextoYModelosDeLenguaje/) |
 
-La [`Clase_23`](Clase_23_ModelosDeDuracion/), modelos de duración, no tiene semana asignada: es optativa y conviene leerla después de la semana 8.
+La [`Clase_23`](Clase_23_ModelosDeDuracion/), modelos de duración, es optativa y conviene leerla después de censura y selección.
 
-Las actividades de la `Clase_22` tienen su propio [calendario](Clase_22_CodigoAsistidoPorIA/README.md#calendario-transversal).
+Las actividades de la `Clase_22` tienen su propio [orden](Clase_22_CodigoAsistidoPorIA/README.md#orden-transversal).
 
 **Cómo usar los cuadernos.** Cada uno indica al inicio su unidad y la sección de las notas. Escriba su predicción antes de correr,
 y lea la salida antes que la «Lectura» que la sigue.
 
 **Un ejercicio termina en una conclusión.** Los cuadernos de método siguen la misma ruta: pregunta, estimación, pruebas, respuesta en sus
-unidades y lo que **no** se puede concluir. La sección «Cierre: qué se puede concluir» sirve de modelo para sus auditorías y su proyecto.
+unidades y lo que **no** se puede concluir. La sección «Cierre: qué se puede concluir» sirve de modelo para su trabajo final.
 
 ## Evaluación
 
-| Componente | Peso | Fecha |
-|---|:--:|---|
-| Primer examen, presencial (unidades 1 a 4) | 25 % | semana del 5 de abril |
-| Segundo examen, presencial (unidades 5 y 6) | 20 % | semana del 24 de mayo |
-| Cinco auditorías; cuentan las cuatro mejores | 20 % | semanas 3, 5, 8, 12 y 15 |
-| Proyecto: propuesta | 5 % | semana del 12 de abril |
-| Proyecto: trabajo escrito y repositorio | 20 % | 28 de mayo |
-| Proyecto: defensa oral, calificación individual | 10 % | 1 al 11 de junio |
+| Componente | Peso | Modalidad | Fecha |
+|---|:--:|---|---|
+| Examen | 50 % | Individual y presencial. Opción múltiple: en cada pregunta, 50 % por la opción correcta y 50 % por la justificación | a mitad del semestre; el día se anuncia en clase |
+| Trabajo final | 50 % | En equipo, con la [guía](Proyecto_Final/) y la [rúbrica](Proyecto_Final/RUBRICA.md) | 28 de mayo de 2027 |
 
-El detalle y el calendario semanal están en el [programa del curso](Notas/Programa_Econometria_II.pdf).
+El examen cubre sólo lo visto en clase, con la dificultad de los ejercicios de las [notas](Notas/). Una justificación parcialmente
+correcta recibe puntos aunque la opción elegida no sea la correcta. El detalle está en el [programa del curso](Notas/Programa_Econometria_II.pdf).
 
 ## Cómo empezar
 

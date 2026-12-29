@@ -2,7 +2,7 @@
 
 **Tema optativo, complemento de la unidad 4** · **Notas de Clase: capítulo 10**
 
-No entra en el calendario semanal. Sirve a quien necesite analizar cuánto tarda en ocurrir un evento, por ejemplo en su proyecto. Conviene
+Es material optativo. Sirve a quien necesite analizar cuánto tarda en ocurrir un evento, por ejemplo en su proyecto. Conviene
 estudiar antes [`Maxima_Verosimilitud`](../Clase_05_EleccionBinaria/Maxima_Verosimilitud.ipynb).
 
 `Modelos_De_Duracion.ipynb` pregunta si un programa de trabajo en prisión se asocia con menos reincidencia y si el riesgo de regresar

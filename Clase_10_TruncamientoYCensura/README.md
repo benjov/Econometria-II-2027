@@ -21,6 +21,9 @@ de gas natural, una variable que el modelo no usa: quedaban 13,702, 83 % de ello
 Las tres esperanzas del Tobit con sus efectos marginales, y la distinción entre censura
 verdadera y solución de esquina, se piden en el ejercicio de aplicación del cap. 8.
 
+**Pruebas y cierre.** Razón de verosimilitudes del Tobit contra el modelo de **dos partes**: se rechaza en las dos aplicaciones. En gas LP, el precio
+reduce la probabilidad de gastar y aumenta el gasto de quienes sí gastan.
+
 ## Cuaderno
 
 `Datos_Censurados.ipynb`

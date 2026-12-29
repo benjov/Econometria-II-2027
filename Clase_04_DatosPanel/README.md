@@ -11,8 +11,10 @@ aniquila —el cuaderno lo muestra con el error que devuelve `linearmodels`—, 
 individuo y de año, los errores estándar agrupados, y la prueba de Hausman programada a mano (sin
 la constante en el contraste y con aviso cuando la diferencia de varianzas no es definida
 positiva), y **primeras diferencias**: con dos periodos coinciden con efectos fijos; con ocho no (el premio
-sindical es de 4.0 % contra 7.3 %), y se discute por qué. La equivalencia con variables dicotómicas, las pruebas $F$ y de Breusch-Pagan, la
-regresión de Mundlak y el parámetro θ se piden en el ejercicio de aplicación del cap. 5.
+sindical es de 4.0 % contra 7.3 %), y se discute por qué. La equivalencia con variables dicotómicas y el parámetro θ se piden en el ejercicio de aplicación del cap. 5.
+
+**Pruebas y cierre.** El cuaderno llega hasta la conclusión: pruebas $F$, de Breusch-Pagan, de Hausman y de Mundlak, elección del modelo y lectura del
+premio sindical (7.3 %). También muestra por qué la prueba de Mundlak agrupada exagera los rechazos con sólo 10 empresas.
 
 ## Cuaderno
 

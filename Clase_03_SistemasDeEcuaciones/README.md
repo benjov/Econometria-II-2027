@@ -78,6 +78,8 @@ los dos casos hay archivo local que descargar.
 Mroz (1987). Zellner (1962); Grunfeld (1958); Breusch y Pagan (1980);
 Kleiber y Zeileis (2010).
 
+**Pruebas y cierre.** `SUR_Grunfeld` termina con una prueba de Wald **entre ecuaciones**: GM y Westinghouse no invierten con la misma regla.
+
 ---
 Parte del curso de Econometría II, Facultad de Economía, UNAM.
 Ver el [README principal](../README.md) para la correspondencia completa entre temario, notas y código.

@@ -11,8 +11,10 @@ Puntos de interés: la restricción de exclusión (estado civil e hijos entran e
 selección, no en la de salarios); la prueba de `ρ = 0`, que es la prueba *z* del coeficiente de
 la razón inversa de Mills; el sentido del sesgo de MCO; y un error instructivo —intercambiar las
 dos ecuaciones al llamar a `Heckman` corre sin aviso y da ρ > 1—. El cuaderno muestra además los errores
-simulados de quienes trabajan, según su educación: ahí se ve el sesgo de selección. Repetir la estimación sin
-restricción de exclusión, para ver la colinealidad, es parte del ejercicio del cap. 8.
+simulados de quienes trabajan, según su educación: ahí se ve el sesgo de selección.
+
+**Pruebas y cierre.** Prueba de $\rho = 0$ por dos caminos y relevancia de la exclusión, con los datos simulados y con los de Mroz (1987),
+donde la corrección no cambia el resultado. Incluye la estimación sin exclusión, que infla los errores estándar.
 
 ## Cuaderno
 
@@ -22,7 +24,7 @@ restricción de exclusión, para ver la colinealidad, es parte del ejercicio del
 
 `womenwk.dta` — datos de ejemplo del manual de Stata: 2,000 mujeres, 1,343 con salario observado.
 Son **simulados** (incluyen las columnas de errores `u` y `v`), lo que permite comprobar la
-estimación. La aplicación con datos reales de Mroz (1987) queda para el ejercicio del cap. 8.
+estimación. Los datos reales de Mroz (1987) se cargan desde `linearmodels`.
 `heckman.py` — implementación del estimador en dos etapas.
 
 ## Referencias

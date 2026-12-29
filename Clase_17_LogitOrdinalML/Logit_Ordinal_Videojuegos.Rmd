@@ -410,7 +410,15 @@ data.frame(predict(OLM_01, newdata = setup_01, type = "class") )
 
 ```
 
+## Cierre: qué se puede concluir
 
+| | Muestra de prueba, rebalanceada | Base completa |
+|---|:--:|:--:|
+| Aciertos del modelo | 85 % | 93 % |
+| Regla «todos ganan menos de 1M» | 71 % | 98 % |
 
+**Respuesta.** En la muestra rebalanceada el modelo le gana con claridad a la regla ingenua. En el mercado completo **pierde** contra ella en aciertos, porque 98 % de los juegos está en la primera categoría. Lo que sí aporta es encontrar a los que la superan: detecta 85 % de los de 1 a 5 millones, aunque sólo 16 % de los que señala en ese rango están ahí de verdad.
 
+**Lo que no se puede concluir.** Que sirva para detectar grandes éxitos: reconoce a 22 % de los de 5 a 20 millones y a 15 % de los de más de 20. Tampoco que las etiquetas causen el ingreso. La base completa incluye los juegos con los que se estimó, así que su columna es algo optimista.
 
+**Lección.** El mismo modelo parece bueno o malo según la muestra y la medida. Reporte siempre la proporción de cada categoría, la regla ingenua y los aciertos **por clase**.

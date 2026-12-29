@@ -41,7 +41,7 @@ El número de carpeta no siempre es el orden de estudio. Éste es el orden del [
 | 2 | Variables instrumentales | 3 | [`Clase_02`](Clase_02_VariablesInstrumentales/) |
 | 3 | Sistemas de ecuaciones | 4 | [`SUR_Grunfeld`](Clase_03_SistemasDeEcuaciones/SUR_Grunfeld.ipynb) y [ecuaciones simultáneas](Clase_03_SistemasDeEcuaciones/) · apoyo: [`MCG`](Clase_01_RegresionLineal/MCG_Heterocedasticidad.ipynb) |
 | 4 y 5 | Datos panel | 5 | [`Clase_04`](Clase_04_DatosPanel/) |
-| 6 | Logit, probit y efectos marginales | 6 y 7 | [`Clase_05`](Clase_05_EleccionBinaria/) |
+| 6 | Máxima verosimilitud y sus pruebas; logit y probit | 6 y 7 | [`Maxima_Verosimilitud`](Clase_05_EleccionBinaria/Maxima_Verosimilitud.ipynb) · [`Modelos_Eleccion_Binaria`](Clase_05_EleccionBinaria/Modelos_Eleccion_Binaria.ipynb) |
 | 7 | Multinomial, ordenado y conteo | 7 | [`06`](Clase_06_LogitMultinomial/) · [`07`](Clase_07_LogitOrdinal/) · [`08`](Clase_08_ModelosDeConteo/) |
 | 8 | Censura y selección | 8 | [`09`](Clase_09_SeleccionDeMuestra/) · [`10`](Clase_10_TruncamientoYCensura/) |
 | 9 | Selección en observables | 9, §9.2 | [`Clase_13`](Clase_13_SeleccionEnObservables/) |
@@ -56,6 +56,9 @@ Las actividades de la `Clase_22` tienen su propio [calendario](Clase_22_CodigoAs
 
 **Cómo usar los cuadernos.** Cada uno indica al inicio su unidad y la sección de las notas. Escriba su predicción antes de correr,
 y lea la salida antes que la «Lectura» que la sigue.
+
+**Un ejercicio termina en una conclusión.** Los cuadernos de método siguen la misma ruta: pregunta, estimación, pruebas, respuesta en sus
+unidades y lo que **no** se puede concluir. La sección «Cierre: qué se puede concluir» sirve de modelo para sus auditorías y su proyecto.
 
 ## Evaluación
 

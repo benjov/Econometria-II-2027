@@ -12,6 +12,8 @@ corresponde tanto al capítulo 7 (el modelo) como al 11 (la evaluación predicti
 Puntos de interés: los umbrales y por qué el vector de regresores no lleva término constante, y
 que el signo del efecto marginal sobre las **categorías intermedias es ambiguo**.
 
+**Pruebas y cierre.** Prueba conjunta de las etiquetas, prueba de Brant (el supuesto de un solo $\beta$ **se rechaza**) y evaluación fuera de la muestra.
+
 ## Cuaderno
 
 `Estimacion_OrdinalLogit.ipynb`

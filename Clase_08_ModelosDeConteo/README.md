@@ -10,6 +10,9 @@ consistentes, pero los errores estándar de Poisson quedan mal, de ahí los robu
 alternativa sería el modelo binomial negativo, que el cuaderno no estima. También se compara con MCO, que
 predice un número negativo de hijos en 368 de 4,358 casos.
 
+**Pruebas y cierre.** Prueba de Cameron y Trivedi, Wald robusta y RESET. La media no está del todo bien especificada, y se muestra cuánto cambia la
+respuesta con modelos más flexibles.
+
 ## Cuaderno
 
 `Poisson_Regress.ipynb`

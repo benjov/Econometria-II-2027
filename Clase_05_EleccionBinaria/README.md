@@ -1,6 +1,6 @@
 # Modelos de elección binaria: probabilidad lineal, logit y probit
 
-**Unidad 4 del temario** · **Notas de Clase: cap. 7, §7.1**
+**Unidad 4 del temario** · **Notas de Clase: caps. 6 y 7, §7.1**
 
 Estimación de la participación laboral de mujeres casadas con los datos de Mroz.
 
@@ -14,9 +14,14 @@ coeficientes difieren por la escala del error (los del logit son unas 1.65 veces
 efectos marginales promedio casi coinciden. El modelo lineal predice probabilidades fuera de [0, 1]
 en 15 de 753 casos. El ejercicio de aplicación del cap. 7 de las notas profundiza en la comparación.
 
-## Cuaderno
+**Pruebas y cierre.** Razones de verosimilitudes, RESET y clasificación. La prueba de forma descubre que `lwg` se midió de manera distinta según el
+resultado, y por eso el modelo que se reporta no la incluye.
 
-`Modelos_Eleccion_Binaria.ipynb`
+## Cuadernos
+
+1. `Maxima_Verosimilitud.ipynb` (cap. 6): el probit estimado desde cero, las pruebas de Wald, razón de verosimilitudes y multiplicador de
+   Lagrange programadas a mano, qué tan seguido se equivocan y qué pasa si la distribución es falsa.
+2. `Modelos_Eleccion_Binaria.ipynb` (cap. 7): efectos marginales, comparación de modelos, pruebas y cierre.
 
 ## Datos
 

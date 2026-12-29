@@ -10,6 +10,8 @@ interpretan *en relación con ella* (el coeficiente de la educación en «trabaj
 efecto marginal, positivo), el cálculo de los efectos marginales, y el supuesto de independencia de
 alternativas irrelevantes, que se examina quitando una alternativa.
 
+**Pruebas y cierre.** Razón de verosimilitudes por variable, prueba para juntar categorías, Hausman-McFadden y clasificación contra la regla ingenua.
+
 ## Cuaderno
 
 `Logit_Multinomial.ipynb`
